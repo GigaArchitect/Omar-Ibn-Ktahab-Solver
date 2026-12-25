@@ -1,0 +1,4 @@
+// resource.rc - Manifest and application icon.
+// Numeric resource types avoid depending on windows.h in windres / zig rc.
+1 24 "app.manifest"
+1 ICON "app.ico"

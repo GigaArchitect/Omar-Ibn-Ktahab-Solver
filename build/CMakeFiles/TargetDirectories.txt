@@ -1,0 +1,4 @@
+/home/cyberman/src/omar-ibn-khtab-solver/build/CMakeFiles/sqlite3.dir
+/home/cyberman/src/omar-ibn-khtab-solver/build/CMakeFiles/omarbook_tests.dir
+/home/cyberman/src/omar-ibn-khtab-solver/build/CMakeFiles/edit_cache.dir
+/home/cyberman/src/omar-ibn-khtab-solver/build/CMakeFiles/rebuild_cache.dir

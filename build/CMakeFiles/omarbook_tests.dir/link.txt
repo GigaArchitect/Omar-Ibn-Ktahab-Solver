@@ -1,0 +1,1 @@
+/usr/bin/c++ -Wl,--dependency-file=CMakeFiles/omarbook_tests.dir/link.d CMakeFiles/omarbook_tests.dir/tests/test_main.cpp.o CMakeFiles/omarbook_tests.dir/src/core.cpp.o CMakeFiles/omarbook_tests.dir/src/database.cpp.o -o omarbook_tests  libsqlite3.a -ldl -lm
